@@ -2,7 +2,7 @@
   "login": "Dung092005",
   "level": 7,
   "overall": "S",
-  "overallPercentile": 0.9441787596479894,
+  "overallPercentile": 0.9448568713458405,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 180,
+      "value": 181,
       "rank": "B",
-      "percentile": 0.7982667291413368
+      "percentile": 0.7992661280546188
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 23,
+      "value": 24,
       "rank": "SSS",
-      "percentile": 0.9964814248300421
+      "percentile": 0.9970849722738985
     },
     {
       "code": "LUK",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 180
+      "value": 181
     },
     {
       "id": "unbroken",
@@ -93,7 +93,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 49
+      "value": 48
     },
     {
       "id": "raider",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 62
+      "value": 63
     },
     {
       "id": "daily-grinder",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -469,5 +474,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-11-29T23:03:49.200Z"
+  "syncedAt": "2026-12-01T07:40:19.911Z"
 }
