@@ -2,7 +2,7 @@
   "login": "Dung092005",
   "level": 7,
   "overall": "S",
-  "overallPercentile": 0.9454108886102859,
+  "overallPercentile": 0.9461615761347116,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -19,9 +19,9 @@
     },
     {
       "code": "AGI",
-      "value": 9,
+      "value": 11,
       "rank": "B",
-      "percentile": 0.8086320323709035
+      "percentile": 0.8306050515402306
     },
     {
       "code": "INT",
@@ -48,22 +48,51 @@
       "percentile": 0.8533054213093526
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "quickdraw",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-04T23:49:55.781Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "yolo",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-04T23:49:55.781Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "raider",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-04T23:49:55.781Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "flawless",
+      "from": "0",
+      "to": "3",
+      "at": "2026-12-04T23:49:55.781Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 1,
-      "value": 9
+      "value": 11
     },
     {
       "id": "quickdraw",
-      "tier": 1,
-      "value": 3
+      "tier": 2,
+      "value": 5
     },
     {
       "id": "yolo",
-      "tier": 1,
-      "value": 9
+      "tier": 2,
+      "value": 11
     },
     {
       "id": "relentless",
@@ -78,7 +107,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 36
+      "value": 38
     },
     {
       "id": "early-bird",
@@ -97,13 +126,13 @@
     },
     {
       "id": "raider",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 2
     },
     {
       "id": "flawless",
-      "tier": 0,
-      "value": 0
+      "tier": 3,
+      "value": 100
     },
     {
       "id": "healer",
@@ -178,6 +207,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-04",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-03",
         "cleared": 0,
@@ -484,5 +518,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-03T18:45:42.637Z"
+  "syncedAt": "2026-12-04T23:49:55.781Z"
 }
