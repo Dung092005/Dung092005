@@ -2,7 +2,7 @@
   "login": "Dung092005",
   "level": 7,
   "overall": "S",
-  "overallPercentile": 0.9474646041032462,
+  "overallPercentile": 0.9475446562330664,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 191,
+      "value": 193,
       "rank": "B",
-      "percentile": 0.8088160208633248
+      "percentile": 0.8106340482462115
     },
     {
       "code": "AGI",
@@ -104,7 +104,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 191
+      "value": 193
     },
     {
       "id": "unbroken",
@@ -119,7 +119,7 @@
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 3
+      "value": 4
     },
     {
       "id": "weekend-warrior",
@@ -179,7 +179,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 64
+      "value": 66
     },
     {
       "id": "daily-grinder",
@@ -194,7 +194,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 41
+      "value": 43
     },
     {
       "id": "boss-slayer",
@@ -214,6 +214,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 3,
@@ -508,17 +513,12 @@
         "date": "2026-10-08",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-07",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 3,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
-    "questsDone": 41,
+    "questsDone": 43,
     "bosses": [
       "2026-11-30",
       "2026-11-09",
@@ -536,5 +536,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-06T23:15:10.234Z"
+  "syncedAt": "2026-12-08T05:38:41.783Z"
 }
