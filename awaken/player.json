@@ -2,7 +2,7 @@
   "login": "Dung092005",
   "level": 7,
   "overall": "S",
-  "overallPercentile": 0.9475446562330664,
+  "overallPercentile": 0.9477412655906502,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 193,
+      "value": 198,
       "rank": "B",
-      "percentile": 0.8106340482462115
+      "percentile": 0.8150537901758261
     },
     {
       "code": "AGI",
@@ -104,7 +104,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 193
+      "value": 198
     },
     {
       "id": "unbroken",
@@ -114,7 +114,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 37
+      "value": 36
     },
     {
       "id": "early-bird",
@@ -124,7 +124,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 24
+      "value": 23
     },
     {
       "id": "gate-opener",
@@ -179,7 +179,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 66
+      "value": 67
     },
     {
       "id": "daily-grinder",
@@ -194,12 +194,12 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 47
+      "value": 49
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 4
+      "value": 5
     },
     {
       "id": "escape-artist",
@@ -214,6 +214,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-09",
         "cleared": 2,
@@ -508,18 +513,14 @@
         "date": "2026-10-11",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-10",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 3,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 47,
+    "questsDone": 49,
     "bosses": [
+      "2026-12-07",
       "2026-11-30",
       "2026-11-09",
       "2026-11-02",
@@ -536,5 +537,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-10T06:46:20.522Z"
+  "syncedAt": "2026-12-11T08:28:06.727Z"
 }

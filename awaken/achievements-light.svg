@@ -79,7 +79,7 @@
 <use href="#i-sword" x="647.5" y="128" width="20" height="20" fill="#08303f"/>
 <text x="687.5" y="130" class="strong" fill="#08303f">Relentless</text>
 <path transform="translate(644.5 166)" d="M0 3 3 0 6 3 3 6Z" fill="#0a78a0"/><path transform="translate(654.5 166)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/><path transform="translate(664.5 166)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/>
-<text x="687.5" y="149" class="caption" fill="#08303f">193 / 1,000</text>
+<text x="687.5" y="149" class="caption" fill="#08303f">198 / 1,000</text>
 <text x="687.5" y="165" class="code" fill="#456b7b">COMMITS</text>
 </g>
 <g>
@@ -99,7 +99,7 @@
 <use href="#i-moon" x="242.5" y="204" width="20" height="20" fill="#0a78a0"/>
 <text x="282.5" y="206" class="strong" fill="#08303f">Night Owl</text>
 <path transform="translate(239.5 242)" d="M0 3 3 0 6 3 3 6Z" fill="#0a78a0"/><path transform="translate(249.5 242)" d="M0 3 3 0 6 3 3 6Z" fill="#0a78a0"/><path transform="translate(259.5 242)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/>
-<text x="282.5" y="225" class="caption" fill="#08303f">37 / 45</text>
+<text x="282.5" y="225" class="caption" fill="#08303f">36 / 45</text>
 <text x="282.5" y="241" class="code" fill="#456b7b">% COMMITS 22–05H</text>
 </g>
 <g>
@@ -119,7 +119,7 @@
 <use href="#i-shield" x="647.5" y="204" width="20" height="20" fill="#08303f"/>
 <text x="687.5" y="206" class="strong" fill="#08303f">Weekend Warrior</text>
 <path transform="translate(644.5 242)" d="M0 3 3 0 6 3 3 6Z" fill="#0a78a0"/><path transform="translate(654.5 242)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/><path transform="translate(664.5 242)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/>
-<text x="687.5" y="225" class="caption" fill="#08303f">24 / 30</text>
+<text x="687.5" y="225" class="caption" fill="#08303f">23 / 30</text>
 <text x="687.5" y="241" class="code" fill="#456b7b">% ON WEEKENDS</text>
 </g>
 <g>
@@ -229,7 +229,7 @@
 <use href="#i-calendar" x="445" y="432" width="20" height="20" fill="#08303f"/>
 <text x="485" y="434" class="strong" fill="#08303f">Diligent</text>
 <path transform="translate(442 470)" d="M0 3 3 0 6 3 3 6Z" fill="#0a78a0"/><path transform="translate(452 470)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/><path transform="translate(462 470)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/>
-<text x="485" y="453" class="caption" fill="#08303f">66 / 150</text>
+<text x="485" y="453" class="caption" fill="#08303f">67 / 150</text>
 <text x="485" y="469" class="code" fill="#456b7b">ACTIVE DAYS</text>
 </g>
 <g>
@@ -259,7 +259,7 @@
 <use href="#i-lock" x="242.5" y="508" width="20" height="20" fill="#456b7b"/>
 <text x="282.5" y="510" class="strong" fill="#456b7b">Quest Hunter</text>
 <path transform="translate(239.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/><path transform="translate(249.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/><path transform="translate(259.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/>
-<text x="282.5" y="529" class="caption" fill="#456b7b">47 / 50</text>
+<text x="282.5" y="529" class="caption" fill="#456b7b">49 / 50</text>
 <text x="282.5" y="545" class="code" fill="#456b7b">QUESTS CLEARED</text>
 </g>
 <g>
@@ -269,7 +269,7 @@
 <use href="#i-boss" x="445" y="508" width="20" height="20" fill="#08303f"/>
 <text x="485" y="510" class="strong" fill="#08303f">Boss Slayer</text>
 <path transform="translate(442 546)" d="M0 3 3 0 6 3 3 6Z" fill="#0a78a0"/><path transform="translate(452 546)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/><path transform="translate(462 546)" d="M0 3 3 0 6 3 3 6Z" fill="#e1e6e8"/>
-<text x="485" y="529" class="caption" fill="#08303f">4 / 10</text>
+<text x="485" y="529" class="caption" fill="#08303f">5 / 10</text>
 <text x="485" y="545" class="code" fill="#456b7b">WEEKLY BOSSES</text>
 </g>
 <g>
@@ -292,5 +292,5 @@
 <text x="80" y="605" class="caption" fill="#08303f">7 / 10</text>
 <text x="80" y="621" class="code" fill="#456b7b">QUEST KINDS</text>
 </g>
-<text x="820" y="646" class="code" fill="#456b7b" text-anchor="end">@Dung092005 · SYNCED 2026-12-10</text>
+<text x="820" y="646" class="code" fill="#456b7b" text-anchor="end">@Dung092005 · SYNCED 2026-12-11</text>
 </svg>
