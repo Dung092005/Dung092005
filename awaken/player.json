@@ -51,38 +51,17 @@
   "events": [
     {
       "kind": "achievement",
+      "subject": "quest-hunter",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-12T08:41:21.763Z"
+    },
+    {
+      "kind": "achievement",
       "subject": "weekend-warrior",
       "from": "0",
       "to": "1",
       "at": "2026-12-05T23:06:51.077Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "quickdraw",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-04T23:49:55.781Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "yolo",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-04T23:49:55.781Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "raider",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-04T23:49:55.781Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "flawless",
-      "from": "0",
-      "to": "3",
-      "at": "2026-12-04T23:49:55.781Z"
     }
   ],
   "achievements": [
@@ -193,8 +172,8 @@
     },
     {
       "id": "quest-hunter",
-      "tier": 0,
-      "value": 49
+      "tier": 1,
+      "value": 51
     },
     {
       "id": "boss-slayer",
@@ -214,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 2,
@@ -508,17 +492,12 @@
         "date": "2026-10-12",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-11",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 3,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 49,
+    "questsDone": 51,
     "bosses": [
       "2026-12-07",
       "2026-11-30",
@@ -537,5 +516,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-11T08:28:06.727Z"
+  "syncedAt": "2026-12-12T08:41:21.763Z"
 }
