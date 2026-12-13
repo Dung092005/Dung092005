@@ -2,7 +2,7 @@
   "login": "Dung092005",
   "level": 7,
   "overall": "S",
-  "overallPercentile": 0.9477412655906502,
+  "overallPercentile": 0.9479330427310292,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 198,
+      "value": 203,
       "rank": "B",
-      "percentile": 0.8150537901758261
+      "percentile": 0.8193025988677893
     },
     {
       "code": "AGI",
@@ -55,13 +55,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-12T08:41:21.763Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "weekend-warrior",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-05T23:06:51.077Z"
     }
   ],
   "achievements": [
@@ -83,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 198
+      "value": 203
     },
     {
       "id": "unbroken",
@@ -93,7 +86,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 36
+      "value": 35
     },
     {
       "id": "early-bird",
@@ -103,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 23
+      "value": 24
     },
     {
       "id": "gate-opener",
@@ -158,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 67
+      "value": 68
     },
     {
       "id": "daily-grinder",
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-12",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-11",
         "cleared": 2,
@@ -487,11 +485,6 @@
         "date": "2026-10-13",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-12",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 3,
@@ -516,5 +509,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-12T08:41:21.763Z"
+  "syncedAt": "2026-12-13T06:49:13.647Z"
 }
