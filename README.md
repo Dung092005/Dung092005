@@ -1,212 +1,28 @@
-<div align="center">
+# Nguyễn Tiến Dũng
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03045e,30:0077b6,60:00b4d8,100:90e0ef&height=230&section=header&text=Nguy%E1%BB%85n%20Ti%E1%BA%BFn%20D%C5%A9ng&fontSize=46&fontColor=f8fafc&animation=twinkling&fontAlignY=32&desc=%5B%20SYSTEM%20%5D%20AI%20%2F%20ML%20Engineer%20%E2%80%94%20Computer%20Vision%20%C2%B7%20NLP%20%C2%B7%20Generative%20AI&descAlignY=55&descSize=17&descColor=cffafe" width="100%" alt="Header banner" />
+ICT Undergraduate @ **USTH** (Class of 2027 · GPA 3.5/4.0) · Hanoi, Vietnam  
+Focusing on **AI / ML Engineering** — RAG & GraphRAG systems, multi-agent workflows, computer vision, and cloud ML infrastructure.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=48CAE4&center=true&vCenter=true&width=700&lines=%5B+SYSTEM+NOTIFICATION+%5D+You+have+been+chosen+as+a+Player.;B.Sc+ICT+%40+USTH+%C2%B7+GPA+3.5+%2F+4.0+%C2%B7+Class+of+2027;AI+%2F+ML+%C2%B7+Computer+Vision+%C2%B7+NLP+%C2%B7+Generative+AI;RAG+pipelines+%C2%B7+LLM+apps+%C2%B7+Shippable+demos" alt="Typing intro" />
-
-<p>
-<a href="https://nguyen-tien-dung.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nguyen--tien--dung.vercel.app-0077b6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=03045e" alt="Portfolio" /></a>
-<a href="https://github.com/Dung092005"><img src="https://img.shields.io/badge/GitHub-Dung092005-00b4d8?style=for-the-badge&logo=github&logoColor=white&labelColor=03045e" alt="GitHub" /></a>
-<a href="mailto:dung09122005@gmail.com"><img src="https://img.shields.io/badge/Email-dung09122005%40gmail.com-48cae4?style=for-the-badge&logo=gmail&logoColor=03045e&labelColor=03045e" alt="Email" /></a>
-</p>
-
-<p>
-<a href="https://github.com/Dung092005?tab=followers"><img src="https://img.shields.io/github/followers/Dung092005?style=for-the-badge&logo=github&color=0077b6&labelColor=03045e" alt="GitHub followers" /></a>
-<a href="https://github.com/Dung092005"><img src="https://komarev.com/ghpvc/?username=dung092005&label=Profile%20views&color=00b4d8&style=for-the-badge&labelColor=03045e" alt="Profile views" /></a>
-<a href="https://github.com/Dung092005?tab=repositories"><img src="https://img.shields.io/badge/Repos-public-48cae4?style=for-the-badge&logo=github&logoColor=03045e&labelColor=03045e" alt="Repos" /></a>
-</p>
-
-</div>
+[Portfolio](https://nguyen-tien-dung.vercel.app/) · [Email](mailto:dung09122005@gmail.com) · [GitHub](https://github.com/Dung092005)
 
 ---
 
-## 🧬 Player Profile
+### Selected Work
 
-> **"I'm Nguyễn Tiến Dũng** — an ICT undergraduate at **USTH (University of Science and Technology of Hanoi)**. I focus on **AI / ML engineering** across **Computer Vision**, **NLP**, and **Generative AI** — turning ideas into reproducible pipelines and shippable demos."
+- [**MediPay Agent**](https://github.com/Dung092005/medipay-agent) — Evidence-grounded GraphRAG assistant for Vietnam Social Health Insurance (BHYT) regulations and hospital fee explanations with verifiable citations. *(Python, LangGraph, FastAPI, Next.js)*
+- [**Olist Dispute Desk**](https://github.com/Dung092005/multi_agent_e-commerce_dispute_investigation) — Multi-agent e-commerce dispute investigation over PostgreSQL with a deterministic refund policy engine and verifier sign-off. *(Python, PostgreSQL, Multi-Agent)*
+- [**Cloud Fraud Detection Platform**](https://github.com/Dung092005/Cloud-Fraud-Detection-Platform-on-AWS-) — Credit card fraud detection infrastructure provisioned on AWS with Terraform (VPC, Bastion, ALB, compute) running LightGBM workloads. *(Terraform, AWS, LightGBM)*
+- [**Personal Deep Research Agent**](https://github.com/Dung092005/chatbot_deep_research) — Evidence-driven research agent with autonomous tool selection, multi-turn synthesis, and execution tracing. *(Python, Tool Use, Agents)*
+- [**Vietnam Labor Law RAG**](https://github.com/Dung092005/Rag_pipeline_chatbot_luat_lao_dong) — Retrieval-augmented Q&A pipeline and Streamlit app for querying Vietnam Labor Law. *(Python, RAG, Streamlit)*
 
-<div align="center">
+### Core Stack
 
-<p>
-<img src="https://img.shields.io/badge/GPA-3.5%20%2F%204.0-0077b6?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=03045e" alt="GPA" />
-<img src="https://img.shields.io/badge/University-USTH%20%C2%B7%20B.Sc%20ICT-0096c7?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=03045e" alt="USTH" />
-<img src="https://img.shields.io/badge/Graduation-2027-00b4d8?style=for-the-badge&logo=academia&logoColor=white&labelColor=03045e" alt="Graduation" />
-<img src="https://img.shields.io/badge/Focus-RAG%20%C2%B7%20LLM%20%C2%B7%20Vision-48cae4?style=for-the-badge&logo=openai&logoColor=03045e&labelColor=03045e" alt="Focus" />
-<img src="https://img.shields.io/badge/Base-Hanoi%2C%20Vietnam-90e0ef?style=for-the-badge&logo=googlemaps&logoColor=03045e&labelColor=03045e" alt="Location" />
-</p>
+- **AI / ML:** Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, LangGraph, OpenCV, LightGBM
+- **Engineering & Web:** FastAPI, Next.js, React, TypeScript, Node.js, C/C++, SQL
+- **Cloud & Data:** AWS, Terraform, Docker, Linux, PostgreSQL, MySQL, FAISS, Pinecone, MLflow
 
-<p>
-<img src="https://img.shields.io/badge/🏅%20Scholarship-Academic%20Encouragement%20(USTH)-f59e0b?style=flat-square&labelColor=03045e" alt="Academic Encouragement Scholarship" />
-<img src="https://img.shields.io/badge/🏅%20Scholarship-Hardship%20Overcoming%20(USTH)-f59e0b?style=flat-square&labelColor=03045e" alt="Hardship Overcoming Scholarship" />
-</p>
+### Background
 
-**Portfolio · CV · Projects →** [**nguyen-tien-dung.vercel.app**](https://nguyen-tien-dung.vercel.app/)
-
-</div>
-
----
-
-## ⚔️ System Window
-
-<!-- AWAKEN:START -->
-<!-- Generated by git-profile-awaken. Edit awaken.json instead of this block. -->
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/banner-light.svg"><img src="awaken/banner-dark.svg" width="100%" alt="Dung092005: system banner"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/hunter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/hunter-light.svg"><img src="awaken/hunter-dark.svg" width="100%" alt="Dung092005: hunter license"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/status-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/status-light.svg"><img src="awaken/status-dark.svg" width="100%" alt="Dung092005: status window"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/arsenal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/arsenal-light.svg"><img src="awaken/arsenal-dark.svg" width="100%" alt="Dung092005: arsenal"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/achievements-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/achievements-light.svg"><img src="awaken/achievements-dark.svg" width="100%" alt="Dung092005: achievements"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/activity-light.svg"><img src="awaken/activity-dark.svg" width="100%" alt="Dung092005: shadow extraction"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/quest-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/quest-light.svg"><img src="awaken/quest-dark.svg" width="49%" alt="Dung092005: active quest"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/skills-light.svg"><img src="awaken/skills-dark.svg" width="49%" alt="Dung092005: passive skills"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contribution-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contribution-light.svg"><img src="awaken/contribution-dark.svg" width="49%" alt="Dung092005: contribution log"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/combat-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/combat-light.svg"><img src="awaken/combat-dark.svg" width="49%" alt="Dung092005: combat record"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/hours-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/hours-light.svg"><img src="awaken/hours-dark.svg" width="49%" alt="Dung092005: hunting hours"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/daily-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/daily-light.svg"><img src="awaken/daily-dark.svg" width="49%" alt="Dung092005: penalty zone"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/bio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/bio-light.svg"><img src="awaken/bio-dark.svg" width="49%" alt="Dung092005: character"></picture>
-<a href="https://nguyen-tien-dung.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/career-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/career-light.svg"><img src="awaken/career-dark.svg" width="49%" alt="Dung092005: career log"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/Dung092005/chatbot_deep_research"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/spotlight-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/spotlight-1-light.svg"><img src="awaken/spotlight-1-dark.svg" width="49%" alt="Dung092005/chatbot_deep_research"></picture></a>
-<a href="https://github.com/Dung092005/Rag_pipeline_chatbot_luat_lao_dong"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/spotlight-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/spotlight-2-light.svg"><img src="awaken/spotlight-2-dark.svg" width="49%" alt="Dung092005/Rag_pipeline_chatbot_luat_lao_dong"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/Dung092005/Discord_Study_Copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/spotlight-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/spotlight-3-light.svg"><img src="awaken/spotlight-3-dark.svg" width="49%" alt="Dung092005/Discord_Study_Copilot"></picture></a>
-<a href="https://github.com/Dung092005/Cloud-Fraud-Detection-Platform-on-AWS-"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/spotlight-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/spotlight-4-light.svg"><img src="awaken/spotlight-4-dark.svg" width="49%" alt="Dung092005/Cloud-Fraud-Detection-Platform-on-AWS-"></picture></a>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/oracle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/oracle-light.svg"><img src="awaken/oracle-dark.svg" width="49%" alt="Dung092005: oracle scroll"></picture>
-</p>
-
-<p align="center">
-<a href="https://nguyen-tien-dung.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contact-1-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contact-1-website-light.svg"><img src="awaken/contact-1-website-dark.svg" width="24%" alt="Website: Portfolio"></picture></a>
-<a href="https://github.com/Dung092005"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contact-2-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contact-2-github-light.svg"><img src="awaken/contact-2-github-dark.svg" width="24%" alt="GitHub: Dung092005"></picture></a>
-<a href="mailto:dung09122005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contact-3-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contact-3-email-light.svg"><img src="awaken/contact-3-email-dark.svg" width="24%" alt="Email: Email"></picture></a>
-<a href="https://nguyen-tien-dung.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/cv-light.svg"><img src="awaken/cv-dark.svg" width="24%" alt="Dung092005: résumé"></picture></a>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-str-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-str-light.svg"><img src="awaken/rune-str-dark.svg" width="24%" alt="STR: rank B"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-agi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-agi-light.svg"><img src="awaken/rune-agi-dark.svg" width="24%" alt="AGI: rank B"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-int-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-int-light.svg"><img src="awaken/rune-int-dark.svg" width="24%" alt="INT: rank B"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-vit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-vit-light.svg"><img src="awaken/rune-vit-dark.svg" width="24%" alt="VIT: rank SSS"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-luk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-luk-light.svg"><img src="awaken/rune-luk-dark.svg" width="24%" alt="LUK: rank B"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-cha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-cha-light.svg"><img src="awaken/rune-cha-dark.svg" width="24%" alt="CHA: rank B"></picture>
-</p>
-<!-- AWAKEN:END -->
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python" /><br /><sub><b>Python</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" /><br /><sub><b>PyTorch</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" /><br /><sub><b>TensorFlow</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /><br /><sub><b>NumPy</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" /><br /><sub><b>OpenCV</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" /><br /><sub><b>FastAPI</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React" /><br /><sub><b>React</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" /><br /><sub><b>Node.js</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C" /><br /><sub><b>C</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" /><br /><sub><b>C++</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java" /><br /><sub><b>Java</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git" /><br /><sub><b>Git</b></sub></td>
-<td align="center" width="90"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" /><br /><sub><b>Linux</b></sub></td>
-</tr>
-</table>
-
-<p>
-<img src="https://img.shields.io/badge/LangChain-1c3c3c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/Hugging%20Face-ffd21e?style=flat-square&logo=huggingface&logoColor=000" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/Transformers-ff9d00?style=flat-square&logo=huggingface&logoColor=white" alt="Transformers" />
-<img src="https://img.shields.io/badge/MLflow-0194e2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
-<img src="https://img.shields.io/badge/Pinecone-0077b6?style=flat-square&labelColor=03045e" alt="Pinecone" />
-<img src="https://img.shields.io/badge/YOLOv8-00ffff?style=flat-square&logo=yolo&logoColor=000" alt="YOLOv8" />
-<img src="https://img.shields.io/badge/TensorRT-76b900?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT" />
-<img src="https://img.shields.io/badge/Terraform-844fba?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-</p>
-
-<sub>Full list on my <a href="https://nguyen-tien-dung.vercel.app/">portfolio</a>.</sub>
-
-</div>
-
----
-
-## 🏆 Project Highlights
-
-<div align="center">
-
-| Quest | Loot | Result |
-|:---:|:---|:---:|
-| 🧠 **NeuralChat** | RAG + LLM · Pinecone | **92%** answer relevance |
-| 👁️ **VisionScan** | YOLOv8 · TensorRT · real-time detection | **45 FPS** · **89%** mAP |
-| ⚙️ **AutoML Pipeline** | MLflow · experiment tracking | **−60%** prototyping time |
-| 🎙️ **DeepVoice Studio** | Vietnamese TTS | **MOS 4.1** / 5.0 |
-
-For demos, stack and write-ups → [**nguyen-tien-dung.vercel.app**](https://nguyen-tien-dung.vercel.app/)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dung092005/Dung092005/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Dung092005/Dung092005/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" width="100%" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-<sub>Widgets drawn nightly from real GitHub data by <a href="https://github.com/billtruong003/git-profile-awaken">Git Profile Awaken</a> · Theme: Frost Elf</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:90e0ef,50:0077b6,100:03045e&height=120&section=footer" width="100%" alt="Footer wave" />
-
-</div>
+- **B.Sc. in Information and Communication Technology (ICT)**, University of Science and Technology of Hanoi (2023 – 2027)
+- **Honors:** USTH Academic Encouragement Scholarship · USTH Hardship Overcoming Scholarship
+- **Languages:** Vietnamese (Native) · English (B2) · French (B1)
