@@ -21,6 +21,10 @@ Focusing on **AI / ML Engineering** — RAG & GraphRAG systems, multi-agent work
 - **Engineering & Web:** FastAPI, Next.js, React, TypeScript, Node.js, C/C++, SQL
 - **Cloud & Data:** AWS, Terraform, Docker, Linux, PostgreSQL, MySQL, FAISS, Pinecone, MLflow
 
+### Certifications
+
+- **Claude Certified Architect – Professional (CCAR-P)** — Anthropic · Score `970 / 1000` · [Verify on Credly](https://www.credly.com/badges/4b471e8a-57fc-4516-bc2a-9288e3e10de7/public_url)
+
 ### Background
 
 - **B.Sc. in Information and Communication Technology (ICT)**, University of Science and Technology of Hanoi (2023 – 2027)
