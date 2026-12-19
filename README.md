@@ -28,5 +28,6 @@ Focusing on **AI / ML Engineering** — RAG & GraphRAG systems, multi-agent work
 ### Background
 
 - **B.Sc. in Information and Communication Technology (ICT)**, University of Science and Technology of Hanoi (2023 – 2027)
+- **100% Full-Tuition Scholarship (2025 – 2026):** One of a select few recipients across the ICT department
 - **Honors:** USTH Academic Encouragement Scholarship · USTH Hardship Overcoming Scholarship · USTH Internship Scholarship
 - **Languages:** Vietnamese (Native) · English (B2) · French (B1)
