@@ -1,9 +1,9 @@
 # Nguyễn Tiến Dũng
 
-ICT Undergraduate @ **USTH** (Class of 2027 · GPA 3.5/4.0) · Hanoi, Vietnam  
+ICT Undergraduate @ **USTH** (Class of 2027 · GPA 3.6/4.0) · Hanoi, Vietnam  
 Focusing on **AI / ML Engineering** — RAG & GraphRAG systems, multi-agent workflows, computer vision, and cloud ML infrastructure.
 
-[Portfolio](https://nguyen-tien-dung.vercel.app/) · [Email](mailto:dung09122005@gmail.com) · [GitHub](https://github.com/Dung092005)
+[Website](https://dungnt.me) · [LinkedIn](https://www.linkedin.com/in/tiendung-usth/) · [Email](mailto:dung09122005@gmail.com) · [GitHub](https://github.com/Dung092005)
 
 ---
 
@@ -30,5 +30,5 @@ Focusing on **AI / ML Engineering** — RAG & GraphRAG systems, multi-agent work
 
 - **B.Sc. in Information and Communication Technology (ICT)**, University of Science and Technology of Hanoi (2023 – 2027)
 - **100% Full-Tuition Scholarship (2025 – 2026):** One of a select few recipients across the ICT department
-- **Honors:** USTH Academic Encouragement Scholarship · USTH Hardship Overcoming Scholarship · USTH Internship Scholarship
+- **Honors:** USTH Academic Encouragement Scholarship (2×) · USTH Hardship Overcoming Scholarship (2×) · USTH Internship Scholarship (Type A2)
 - **Languages:** Vietnamese (Native) · English (B2) · French (B1)
