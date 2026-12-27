@@ -24,6 +24,7 @@ Focusing on **AI / ML Engineering** — RAG & GraphRAG systems, multi-agent work
 ### Certifications
 
 - **Claude Certified Architect – Professional (CCAR-P)** — Anthropic · Score `970 / 1000` · [Verify on Credly](https://www.credly.com/badges/4b471e8a-57fc-4516-bc2a-9288e3e10de7/public_url)
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** — Amazon Web Services (AWS) · Issued Dec 2026 · [Verify on Credly](https://www.credly.com/badges/919f9881-9789-4fdf-a12c-78f1b1daceda/public_url)
 
 ### Background
 
